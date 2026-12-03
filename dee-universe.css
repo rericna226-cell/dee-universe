@@ -452,6 +452,62 @@ details > div { padding: 0 18px 18px; color: var(--muted); }
   html[lang="es"] .hero h1 { font-size: clamp(34px, 11vw, 66px); }
 }
 
+/* Física en acción · nueve fenómenos (propuesta editorial, noviembre de 2026) */
+.phenom-block { margin-top: 64px; }
+.phenom-block, .phenom-card, #fisica-en-accion-video, #physics-in-action-video { scroll-margin-top: calc(var(--header) + 20px); }
+.phenom-block-head { max-width: 760px; margin-bottom: 24px; }
+.phenom-block-head h3 { margin: 8px 0 6px; font-size: clamp(24px, 3vw, 34px); line-height: 1.1; letter-spacing: -.02em; }
+.phenom-block-head p { margin: 0; color: var(--ice); }
+.phenom-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.phenom-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, rgba(11,23,43,.78), rgba(8,17,31,.58));
+  overflow: hidden;
+}
+.phenom-card .video-card { padding: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+.phenom-card .video-card video { border-radius: 0; }
+.phenom-body { display: flex; flex: 1; flex-direction: column; padding: 20px 22px 22px; }
+.phenom-num { color: var(--cyan); font-size: 11px; font-weight: 850; letter-spacing: .12em; }
+.phenom-card h4 { margin: 6px 0 4px; font-size: 20px; line-height: 1.2; }
+.phenom-kicker { margin: 0 0 10px; color: var(--ice); font-weight: 700; font-size: 14px; }
+.phenom-body > p:not(.phenom-kicker) { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+.phenom-body details { margin-bottom: 16px; }
+.phenom-body summary { padding: 11px 14px; font-size: 13px; }
+.phenom-body details > div { padding: 0 14px 14px; font-size: 14px; }
+.phenom-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: auto; }
+.phenom-ref { color: var(--muted); font-size: 12px; }
+
+.video-slot {
+  position: relative;
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  aspect-ratio: 16 / 9;
+  text-align: center;
+  color: var(--ice);
+  background:
+    linear-gradient(rgba(118,220,255,.07) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(118,220,255,.07) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(circle at 50% 50%, rgba(101,150,255,.2), transparent 60%),
+    #050c19;
+}
+.video-card--pending > .video-slot--feature { border-radius: 13px; }
+.video-slot-label { font-size: 11px; font-weight: 850; letter-spacing: .16em; text-transform: uppercase; color: var(--cyan); }
+.video-slot-note { font-size: 13px; color: var(--muted); }
+
+.docs-grid--four { grid-template-columns: repeat(4, minmax(0,1fr)); }
+
+@media (max-width: 1060px) {
+  .phenom-grid, .docs-grid--four { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 760px) {
+  .phenom-block { margin-top: 48px; }
+  .phenom-grid, .docs-grid--four { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
