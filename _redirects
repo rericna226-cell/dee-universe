@@ -1,3 +1,10 @@
-# Clean, language-specific public routes for Cloudflare.
-/home /index.html 200
+# Rutas públicas limpias por idioma (Cloudflare Pages).
+# Español
 /home-es /indexES.html 200
+/es /indexES.html 200
+# English
+/home /index.html 200
+/en /index.html 200
+/en/ /index.html 200
+/en/physics-in-action /physics-in-action 200
+/en/documentation /documentation 200
