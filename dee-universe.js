@@ -57,10 +57,10 @@
         evolution: ['4. Una historia', 'Al repetir los ticks aparecen patrones que se mueven, se encuentran y dejan huellas.']
       },
       en: {
-        grid: ['1. 3D lattice', 'The world is represented as discrete positions organized in three dimensions.'],
-        neighbor: ['2. Local neighborhood', 'A position reads local information. The figure conceptually highlights the center position and its immediate surroundings.'],
-        tick: ['3. One tick', 'All positions apply the same dynamics to prepare the next state. The animation does not reproduce the proprietary rule.'],
-        evolution: ['4. Evolution', 'Repeated ticks create a global history: patterns, encounters, persistence and transformations.']
+        grid: ['1. A 3D network', 'The world is a network of positions in three dimensions. Each position holds information.'],
+        neighbor: ['2. One position and its neighbors', 'To change, each position uses the information it already holds and that of its neighbors.'],
+        tick: ['3. One tick', 'A tick is one update step: every position changes at the same time under the same rule. The drawing does not show the real rule.'],
+        evolution: ['4. A history', 'As ticks repeat, patterns appear that move, meet and leave traces.']
       }
     };
     const lang = document.documentElement.lang.startsWith('es') ? 'es' : 'en';
