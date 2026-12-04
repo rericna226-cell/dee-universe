@@ -51,10 +51,10 @@
     const phases = ['grid', 'neighbor', 'tick', 'evolution'];
     const labels = {
       es: {
-        grid: ['1. Retícula 3D', 'El mundo se representa como posiciones discretas organizadas en tres dimensiones.'],
-        neighbor: ['2. Entorno local', 'Una posición consulta información local. La figura destaca conceptualmente la posición central y su entorno inmediato.'],
-        tick: ['3. Un tick', 'Todas las posiciones aplican la misma dinámica para preparar el siguiente estado. La animación no reproduce la regla propietaria.'],
-        evolution: ['4. Evolución', 'Al repetir los ticks aparece una historia global: patrones, encuentros, persistencia y transformaciones.']
+        grid: ['1. Una red en 3D', 'El mundo es una red de posiciones en tres dimensiones. Cada posición guarda información.'],
+        neighbor: ['2. Una posición y sus vecinas', 'Para cambiar, cada posición usa la información que ya guarda y la de sus vecinas.'],
+        tick: ['3. Un tick', 'Un tick es un paso de actualización: todas las posiciones cambian a la vez con la misma regla. El dibujo no muestra la regla real.'],
+        evolution: ['4. Una historia', 'Al repetir los ticks aparecen patrones que se mueven, se encuentran y dejan huellas.']
       },
       en: {
         grid: ['1. 3D lattice', 'The world is represented as discrete positions organized in three dimensions.'],
