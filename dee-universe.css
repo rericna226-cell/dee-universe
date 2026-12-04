@@ -474,9 +474,6 @@ details > div { padding: 0 18px 18px; color: var(--muted); }
 .phenom-card h4 { margin: 6px 0 4px; font-size: 20px; line-height: 1.2; }
 .phenom-kicker { margin: 0 0 10px; color: var(--ice); font-weight: 700; font-size: 14px; }
 .phenom-body > p:not(.phenom-kicker) { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
-.phenom-body details { margin-bottom: 16px; }
-.phenom-body summary { padding: 11px 14px; font-size: 13px; }
-.phenom-body details > div { padding: 0 14px 14px; font-size: 14px; }
 .phenom-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: auto; }
 .phenom-ref { color: var(--muted); font-size: 12px; }
 
