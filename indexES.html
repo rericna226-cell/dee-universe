@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DEE Universe v27: una dinámica discreta tridimensional explícita para estudiar emergencia, procesamiento nativo y sectores físicos efectivos con evidencia, matemática y límites declarados.">
+  <meta name="description" content="DEE es un modelo de un mundo en tres dimensiones, formado por una red de posiciones que cambian paso a paso con una misma regla. Descubre qué comportamientos surgen y cómo se comprueban.">
   <meta name="theme-color" content="#040711">
-  <title>DEE Universe v27 · Dinámica discreta, procesamiento y física efectiva</title>
+  <title>DEE Universe v27 · Un mundo que cambia paso a paso</title>
   <link rel="canonical" href="https://dee-universe.com/home-es">
   <link rel="alternate" hreflang="en" href="https://dee-universe.com/home">
   <link rel="alternate" hreflang="es" href="https://dee-universe.com/home-es">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="DEE Universe v27 · Dinámica discreta, procesamiento y física efectiva">
-  <meta property="og:description" content="Comprende primero el mecanismo: retícula 3D, estado local, ticks y una misma dinámica. Después explora evidencia, procesamiento nativo y sectores físicos efectivos.">
+  <meta property="og:title" content="DEE Universe v27 · Un mundo que cambia paso a paso">
+  <meta property="og:description" content="Un modelo en tres dimensiones donde cada posición cambia según su estado y el de sus vecinas. Al repetir la regla, tick a tick, aparecen patrones que se mueven, se encuentran y dejan huellas.">
   <meta property="og:url" content="https://dee-universe.com/home-es">
   <meta property="og:image" content="https://dee-universe.com/DEEUniverseLOGOBlanco.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,8 +20,8 @@
   <link rel="shortcut icon" href="/favicon.ico?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
   <link rel="manifest" href="/site.webmanifest?v=2">
-  <link rel="stylesheet" href="dee-universe.css?v=27.2">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ResearchProject","name":"DEE Universe","url":"https://dee-universe.com/home-es","description":"Proyecto de investigación sobre una dinámica discreta tridimensional, procesamiento nativo y sectores físicos efectivos.","creator":{"@type":"Person","name":"Ivan Erick Tlaltecatl Morales"}}</script>
+  <link rel="stylesheet" href="dee-universe.css?v=27.3">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ResearchProject","name":"DEE Universe","url":"https://dee-universe.com/home-es","description":"Proyecto de investigación sobre un modelo de un mundo en tres dimensiones que cambia paso a paso con una misma regla local.","creator":{"@type":"Person","name":"Ivan Erick Tlaltecatl Morales"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
@@ -44,21 +44,22 @@
     <section class="hero" id="dee" aria-labelledby="hero-title">
       <div class="hero-inner">
         <div>
-          <div class="eyebrow">DEE Universe · Kernel v27</div>
-          <h1 id="hero-title">Una regla local. Un mundo tridimensional. Comportamientos que aparecen con el tiempo.</h1>
-          <p class="hero-lead">DEE es un autómata celular tridimensional de estado interno. Cada posición consulta su entorno local y todas evolucionan paso a paso bajo una misma dinámica. El proyecto estudia qué organizaciones, formas de procesamiento y descripciones físicas efectivas pueden surgir de esa evolución.</p>
-          <p class="hero-note">La web separa resultados internos de DEE, construcciones matemáticas e hipótesis de correspondencia con nuestro universo. Comprender el mecanismo viene antes que atribuirle significado físico.</p>
-          <div class="hero-actions"><a class="button button--solid" href="#que-es">Entender DEE</a><a class="button" href="#evidencia">Explorar la evidencia</a></div>
+          <div class="eyebrow">DEE Universe · Versión 27</div>
+          <h1 id="hero-title">Un mundo que cambia paso a paso</h1>
+          <p class="hero-lead">DEE es un modelo de un mundo en tres dimensiones, formado por una red de posiciones. Cada posición guarda información y cambia según su propio estado y el de sus vecinas. Todas siguen la misma regla.</p>
+          <p class="hero-note">Al repetir esa regla, aparecen patrones que se mueven, se encuentran y dejan huellas que influyen en lo que ocurre después. Este tipo de modelo se llama <strong>autómata celular</strong>.</p>
+          <div class="hero-actions"><a class="button button--solid" href="#que-es">Entender DEE</a><a class="button" href="#fisica-en-accion">Explorar los fenómenos</a></div>
         </div>
-        <div class="concept-card" data-concept data-phase="grid" aria-label="Ilustración conceptual de una retícula DEE">
-          <div class="concept-top"><div><div class="eyebrow">DEE en una imagen</div><div class="concept-title">De una posición local a una historia global</div></div><div class="concept-disclosure">ILUSTRACIÓN CONCEPTUAL · No reproduce el kernel ni telemetría experimental.</div></div>
-          <div class="lattice-stage"><div class="lattice-scene" aria-hidden="true"><div class="lattice-layer"><span class="cell" data-cell="0" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="1" aria-hidden="true"></span><span class="cell" data-cell="2" aria-hidden="true"></span><span class="cell" data-cell="3" aria-hidden="true"></span><span class="cell" data-cell="4" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="5" aria-hidden="true"></span><span class="cell" data-cell="6" aria-hidden="true"></span><span class="cell" data-cell="7" aria-hidden="true"></span><span class="cell" data-cell="8" data-path="true" aria-hidden="true"></span></div><div class="lattice-layer"><span class="cell" data-cell="9" aria-hidden="true"></span><span class="cell" data-cell="10" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="11" aria-hidden="true"></span><span class="cell" data-cell="12" aria-hidden="true"></span><span class="cell" data-cell="13" data-center="true" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="14" aria-hidden="true"></span><span class="cell" data-cell="15" aria-hidden="true"></span><span class="cell" data-cell="16" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="17" aria-hidden="true"></span></div><div class="lattice-layer"><span class="cell" data-cell="18" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="19" aria-hidden="true"></span><span class="cell" data-cell="20" aria-hidden="true"></span><span class="cell" data-cell="21" aria-hidden="true"></span><span class="cell" data-cell="22" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="23" aria-hidden="true"></span><span class="cell" data-cell="24" aria-hidden="true"></span><span class="cell" data-cell="25" aria-hidden="true"></span><span class="cell" data-cell="26" data-path="true" aria-hidden="true"></span></div></div></div>
-          <div class="concept-status" aria-live="polite"><strong data-concept-title>1. Retícula 3D</strong><span data-concept-body>El mundo se representa como posiciones discretas organizadas en tres dimensiones.</span></div>
+        <div class="concept-card" data-concept data-phase="grid" aria-label="Ilustración: una posición y sus posiciones vecinas">
+          <div class="concept-top"><div><div class="eyebrow">DEE en una imagen</div><div class="concept-title">Una posición y sus vecinas</div></div><div class="concept-disclosure">En cada paso, una posición usa la información que ya guarda y la de sus vecinas. El dibujo muestra una vista simplificada.</div></div>
+                    <div class="lattice-stage"><div class="lattice-scene" aria-hidden="true"><div class="lattice-layer"><span class="cell" data-cell="0" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="1" aria-hidden="true"></span><span class="cell" data-cell="2" aria-hidden="true"></span><span class="cell" data-cell="3" aria-hidden="true"></span><span class="cell" data-cell="4" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="5" aria-hidden="true"></span><span class="cell" data-cell="6" aria-hidden="true"></span><span class="cell" data-cell="7" aria-hidden="true"></span><span class="cell" data-cell="8" data-path="true" aria-hidden="true"></span></div><div class="lattice-layer"><span class="cell" data-cell="9" aria-hidden="true"></span><span class="cell" data-cell="10" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="11" aria-hidden="true"></span><span class="cell" data-cell="12" aria-hidden="true"></span><span class="cell" data-cell="13" data-center="true" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="14" aria-hidden="true"></span><span class="cell" data-cell="15" aria-hidden="true"></span><span class="cell" data-cell="16" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="17" aria-hidden="true"></span></div><div class="lattice-layer"><span class="cell" data-cell="18" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="19" aria-hidden="true"></span><span class="cell" data-cell="20" aria-hidden="true"></span><span class="cell" data-cell="21" aria-hidden="true"></span><span class="cell" data-cell="22" data-path="true" aria-hidden="true"></span><span class="cell" data-cell="23" aria-hidden="true"></span><span class="cell" data-cell="24" aria-hidden="true"></span><span class="cell" data-cell="25" aria-hidden="true"></span><span class="cell" data-cell="26" data-path="true" aria-hidden="true"></span></div></div></div>
+          <div class="concept-legend" aria-hidden="true"><span><i class="legend-dot legend-dot--center"></i>Una posición</span><span><i class="legend-dot legend-dot--neighbor"></i>Posiciones vecinas</span></div>
+          <div class="concept-status" aria-live="polite"><strong data-concept-title>1. Una red en 3D</strong><span data-concept-body>El mundo es una red de posiciones en tres dimensiones.</span></div>
           <div class="concept-controls" aria-label="Etapas de la explicación visual">
-            <button class="phase-button" type="button" data-phase="grid" aria-pressed="true">Retícula</button>
-            <button class="phase-button" type="button" data-phase="neighbor" aria-pressed="false">Entorno</button>
+            <button class="phase-button" type="button" data-phase="grid" aria-pressed="true">Red</button>
+            <button class="phase-button" type="button" data-phase="neighbor" aria-pressed="false">Vecinas</button>
             <button class="phase-button" type="button" data-phase="tick" aria-pressed="false">Tick</button>
-            <button class="phase-button" type="button" data-phase="evolution" aria-pressed="false">Evolución</button>
+            <button class="phase-button" type="button" data-phase="evolution" aria-pressed="false">Historia</button>
             <button class="play-toggle" type="button" data-play-toggle aria-pressed="true">Pausar</button>
           </div>
         </div>
@@ -66,199 +67,201 @@
     </section>
 
     <section class="section" id="que-es" aria-labelledby="what-title">
-      <div class="section-head section-head--center"><div class="eyebrow">DEE en 30 segundos</div><h2 id="what-title">Primero entiende el mundo. Después pregunta qué puede emerger.</h2><p>DEE no comienza introduciendo partículas, memoria o ecuaciones físicas conocidas. Comienza con posiciones, estado local y una regla de evolución.</p></div>
-      <div class="quick-grid">
-        <article class="quick-card"><strong>1</strong><h3>Un espacio 3D</h3><p>El laboratorio DEE es una retícula tridimensional finita de posiciones discretas.</p></article>
-        <article class="quick-card"><strong>2</strong><h3>Cada posición tiene estado</h3><p>Una posición conserva información interna. Una imagen de “ocupado o vacío” no representa todo el microestado.</p></article>
-        <article class="quick-card"><strong>3</strong><h3>La interacción es local</h3><p>Cada actualización usa información de la propia posición y de su entorno inmediato. No existe un controlador central escribiendo el resultado global.</p></article>
-        <article class="quick-card"><strong>4</strong><h3>El tiempo avanza en ticks</h3><p>La misma dinámica se aplica repetidamente. Esa repetición produce una historia completa del sistema.</p></article>
+      <div class="section-head section-head--center"><div class="eyebrow">DEE en 30 segundos</div><h2 id="what-title">Cómo funciona DEE</h2></div>
+      <div class="quick-grid quick-grid--three">
+        <article class="quick-card"><strong>1</strong><h3>Una red en tres dimensiones</h3><p>Cada lugar de la red se llama posición. Guarda información, aunque en una imagen parezca vacío.</p></article>
+        <article class="quick-card"><strong>2</strong><h3>Una regla para todas las posiciones</h3><p>La regla determina qué cambia a partir de la información de cada posición y de sus vecinas.</p></article>
+        <article class="quick-card"><strong>3</strong><h3>El tiempo avanza por pasos</h3><p>Cada paso de actualización se llama <strong class="term">tick</strong>. Al repetirlo, se forma la historia del modelo.</p></article>
       </div>
-      <div class="science-note">DEE primero se <strong>construye, ejecuta y mide</strong>. Después se pregunta qué formalización matemática describe correctamente un sector. La teoría física conocida no se inserta como respuesta de antemano.</div>
     </section>
 
     <section class="section section--wide" aria-labelledby="simple-title">
-      <div class="section-head"><div class="eyebrow">De simple a complejo</div><h2 id="simple-title">La progresión importa: cada nivel nace del anterior.</h2><p>No presentamos “memoria”, “aprendizaje” o “física” como etiquetas aisladas. La cadena causal ayuda a ver cómo pueden aparecer dentro de una misma dinámica.</p></div>
+      <div class="section-head"><div class="eyebrow">De simple a complejo</div><h2 id="simple-title">De los primeros cambios a comportamientos más complejos</h2><p>Una regla que actúa entre posiciones vecinas puede dar lugar a cambios que se extienden por la red. Los encuentros dejan huellas que influyen en cómo responde el modelo más adelante.</p></div>
       <div class="story-line">
-        <article class="story-step"><span>01</span><h3>Movimiento</h3><p>Una configuración puede trasladarse en sectores definidos.</p></article>
-        <article class="story-step"><span>02</span><h3>Encuentro</h3><p>Dos configuraciones pueden coincidir y modificar el estado posterior.</p></article>
-        <article class="story-step"><span>03</span><h3>Persistencia</h3><p>Parte de una transformación puede permanecer o regenerarse.</p></article>
-        <article class="story-step"><span>04</span><h3>Historia</h3><p>El pasado puede cambiar la respuesta del presente.</p></article>
-        <article class="story-step"><span>05</span><h3>Procesamiento</h3><p>Entradas posteriores pueden ser transformadas según el estado producido antes.</p></article>
-        <article class="story-step"><span>06</span><h3>Descripción efectiva</h3><p>Un observador puede conservar sólo las variables suficientes para describir un régimen.</p></article>
+        <article class="story-step"><span>01</span><h3>Un patrón se mueve</h3><p>En ciertas condiciones, vuelve a formarse en posiciones sucesivas.</p></article>
+        <article class="story-step"><span>02</span><h3>Dos patrones se encuentran</h3><p>Su encuentro cambia lo que sucede en los pasos siguientes.</p></article>
+        <article class="story-step"><span>03</span><h3>El cambio puede durar</h3><p>Parte de lo que dejó el encuentro se mantiene o vuelve a formarse.</p></article>
+        <article class="story-step"><span>04</span><h3>El pasado influye</h3><p>Una señal nueva puede encontrar un entorno que ya cambió por lo que ocurrió antes.</p></article>
+        <article class="story-step"><span>05</span><h3>La respuesta cambia</h3><p>La misma señal puede producir un resultado distinto según el estado en que encuentre el entorno.</p></article>
+        <article class="story-step"><span>06</span><h3>Podemos describir el comportamiento</h3><p>Para algunos casos basta con seguir unas cuantas propiedades, como la posición de un patrón o el tiempo que tarda en llegar.</p></article>
       </div>
     </section>
 
     <section class="section" id="capacidades" aria-labelledby="cap-title">
-      <div class="section-head"><div class="eyebrow">Qué ha mostrado v27 dentro de DEE</div><h2 id="cap-title">Resultados internos, sin convertirlos automáticamente en afirmaciones sobre la naturaleza.</h2><p>Estas familias resumen capacidades demostradas o formalizadas dentro de dominios identificados. El detalle cuantitativo pertenece a la documentación y a la evidencia reproducible.</p></div>
+      <div class="section-head"><div class="eyebrow">Qué ha mostrado v27</div><h2 id="cap-title">Capacidades de DEE</h2><p>Las pruebas de DEE v27 muestran qué puede ocurrir dentro del modelo bajo condiciones concretas. Estas son algunas de las capacidades que se han medido o descrito con matemáticas.</p></div>
       <div class="cap-grid">
-        <article class="cap-card"><div class="eyebrow">Transporte e interacción</div><h3>Configuraciones que se mueven y se encuentran</h3><p>Sectores preparados muestran transporte local y resultados de interacción dependientes de las condiciones presentes y del destino.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
-        <article class="cap-card"><div class="eyebrow">Persistencia e identidad</div><h3>Una organización puede sobrevivir al cambio de sus componentes</h3><p>La identidad operacional puede conservarse aunque cambien posiciones o registros concretos que la sostienen.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
-        <article class="cap-card"><div class="eyebrow">Medición interna</div><h3>Observar también es una interacción</h3><p>Sondas y lectores DEE pueden producir registros sobre una relación objetivo–interacción–lectura; un campo aislado no se declara “observador universal” por su nombre.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span><span class="badge badge--derived">Formalizado</span></div></article>
-        <article class="cap-card"><div class="eyebrow">Memoria e historia</div><h3>El pasado puede modificar una respuesta futura</h3><p>La historia puede persistir en fases, relaciones o paisajes distribuidos y alterar qué respuesta aparece ante una consulta posterior.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
-        <article class="cap-card"><div class="eyebrow">Aprendizaje y función</div><h3>Una interacción puede escribir una transformación utilizable</h3><p>En dominios controlados se han demostrado relaciones aprendidas, consultas reservadas, composición, transferencia funcional y reprogramación.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span><span class="badge badge--derived">Composición derivada + probada</span></div></article>
-        <article class="cap-card"><div class="eyebrow">Contexto y procesos</div><h3>El mismo estímulo no siempre encuentra el mismo presente</h3><p>Estados creados por historias diferentes pueden transformar una perturbación posterior de forma distinta, incluso cuando lecturas parciales parecen equivalentes.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
+        <article class="cap-card"><h3>Los patrones pueden moverse y cambiar al encontrarse</h3><p>En pruebas preparadas, algunos patrones se desplazaron por la red. Al encontrarse con otros, el resultado dependió del estado del entorno y de adónde podían llegar después.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
+        <article class="cap-card"><h3>Un patrón puede seguir funcionando aunque cambien sus partes</h3><p>Las posiciones que forman un patrón pueden cambiar durante el recorrido. En ciertos casos, el patrón sigue cumpliendo la misma función.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
+        <article class="cap-card"><h3>Medir también implica interactuar</h3><p>Dentro de DEE, un instrumento puede interactuar con una parte del modelo y registrar el resultado. Para entender una medición importa saber qué se observó, cómo intervino el instrumento y qué quedó registrado.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span><span class="badge badge--derived">Formalizado</span></div></article>
+        <article class="cap-card"><h3>El entorno puede conservar huellas del pasado</h3><p>Una interacción puede dejar un cambio repartido por el entorno. Cuando llega otra señal, esa huella puede cambiar la respuesta.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
+        <article class="cap-card"><h3>Una prueba previa puede cambiar lo que hace el modelo</h3><p>En algunas pruebas, una interacción dejó un cambio que el modelo pudo usar para responder más adelante. El equipo lo comprobó con señales reservadas para la verificación. También estudió cuándo se pueden encadenar operaciones, trasladar una función a otra configuración o cambiar una respuesta que ya se había establecido.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span><span class="badge badge--derived">Formalizado</span></div></article>
+        <article class="cap-card"><h3>Dos zonas que parecen iguales pueden responder de forma distinta</h3><p>Si tuvieron historias diferentes, dos zonas pueden guardar información distinta aunque una medición parcial dé el mismo resultado. Una señal posterior puede revelar esa diferencia.</p><div class="badge-row"><span class="badge badge--measured">Medido en DEE</span></div></article>
       </div>
     </section>
 
     <section class="section" id="evidencia" aria-labelledby="proof-title">
       <div class="proof-layout">
-        <div><div class="eyebrow">Cómo sabemos</div><h2 id="proof-title">No todas las afirmaciones tienen el mismo estatus.</h2><p class="kicker-line">DEE v27 usa una taxonomía explícita para impedir que una analogía se convierta por lenguaje en una demostración.</p><p class="muted">También se conservan resultados negativos, controles que desmontan interpretaciones anteriores y correcciones de medición. Cuando una lectura vieja queda superada, se conserva la genealogía y se actualiza la interpretación vigente.</p><div class="button-row"><a class="button button--solid" href="#documentos">Ruta de lectura</a><a class="button" href="#colaboracion">Proponer réplica</a></div></div>
+        <div><div class="eyebrow">Cómo sabemos</div><h2 id="proof-title">Cómo se comprueban los resultados</h2><p class="muted">Los controles ayudan a comparar explicaciones. Cuando un efecto esperado no aparece o una medición cambia la interpretación, DEE conserva el resultado y deja registro de qué se corrigió.</p><div class="button-row"><a class="button button--solid" href="#documentos">Ruta de lectura</a><a class="button" href="#colaboracion">Proponer réplica</a></div></div>
         <div class="claim-stack">
-          <article class="claim-card"><div class="claim-index">1</div><div><h3>Regla exacta</h3><p>Una operación que pertenece al source v27.</p></div></article>
-          <article class="claim-card"><div class="claim-index">2</div><div><h3>Deducción</h3><p>Una consecuencia demostrada a partir de premisas explícitas.</p></div></article>
-          <article class="claim-card"><div class="claim-index">3</div><div><h3>Resultado de dominio</h3><p>Una medición con aparato, horizonte y controles identificados.</p></div></article>
-          <article class="claim-card"><div class="claim-index">4</div><div><h3>Construcción sectorial</h3><p>Un desarrollo matemático bajo condiciones de reducción declaradas.</p></div></article>
-          <article class="claim-card"><div class="claim-index">5</div><div><h3>Hipótesis de correspondencia</h3><p>La pregunta adicional de si una estructura DEE representa un fenómeno de nuestro universo.</p></div></article>
+          <article class="claim-card"><div class="claim-index">1</div><div><h3>Regla programada</h3><p>Una instrucción que forma parte del código de DEE.</p></div></article>
+          <article class="claim-card"><div class="claim-index">2</div><div><h3>Conclusión matemática</h3><p>Un resultado que se deduce a partir de reglas o supuestos explícitos.</p></div></article>
+          <article class="claim-card"><div class="claim-index">3</div><div><h3>Resultado medido</h3><p>Lo que se observó en una prueba bajo condiciones concretas.</p></div></article>
+          <article class="claim-card"><div class="claim-index">4</div><div><h3>Descripción para ciertos casos</h3><p>Una forma matemática de explicar cómo se comporta DEE bajo determinadas condiciones.</p></div></article>
+          <article class="claim-card"><div class="claim-index">5</div><div><h3>Hipótesis abierta</h3><p>Una posible relación con nuestro universo que queda por comprobar.</p></div></article>
         </div>
       </div>
     </section>
 
     <section class="section" id="procesamiento" aria-labelledby="processing-title">
       <div class="processing-layout">
-        <div><div class="eyebrow">Procesamiento nativo</div><h2 id="processing-title">Una experiencia puede cambiar cómo se transforma la siguiente.</h2><p>En DEE, “procesamiento” no significa parecido visual con un cerebro. Significa una transformación causal de entradas, estados o respuestas. “Aprendizaje” se usa cuando existe una relación experimental entre entrenamiento, estado producido y respuesta futura.</p><div class="processing-sequence">
-          <div class="sequence-row"><strong>01</strong><p>Una interacción prepara un cambio interno.</p></div>
-          <div class="sequence-row"><strong>02</strong><p>Ese cambio puede conservar una relación o modificar accesibilidad.</p></div>
-          <div class="sequence-row"><strong>03</strong><p>Una consulta posterior encuentra un presente diferente.</p></div>
-          <div class="sequence-row"><strong>04</strong><p>La respuesta futura cambia de manera reproducible dentro del dominio.</p></div>
+        <div><div class="eyebrow">Procesamiento</div><h2 id="processing-title">Cómo procesa información DEE</h2><p>En DEE, procesar información significa que una interacción cambia una señal, lo que guarda una parte del modelo o cómo responderá después. El proyecto habla de <strong class="term">aprendizaje</strong> cuando las pruebas conectan una experiencia previa con un cambio interno y una respuesta posterior que puede volver a observarse.</p><div class="processing-sequence">
+          <div class="sequence-row"><strong>01</strong><p>Una señal o interacción cambia una parte del modelo.</p></div>
+          <div class="sequence-row"><strong>02</strong><p>Parte de ese cambio queda guardado o modifica qué caminos están al alcance de otra señal.</p></div>
+          <div class="sequence-row"><strong>03</strong><p>Una señal nueva encuentra un entorno distinto.</p></div>
+          <div class="sequence-row"><strong>04</strong><p>Al repetir la prueba en las mismas condiciones, se puede comprobar si cambia la respuesta.</p></div>
         </div></div>
-        <div class="video-card"><video data-dee-video controls muted playsinline preload="metadata" aria-label="Visualización conceptual de interacción DEE"><source src="04_topological_collider.webm" type="video/webm"><source src="04_topological_collider.mp4" type="video/mp4"></video><p>VISUAL 04 · Reutilizado con precaución. Visualización simplificada de interacción; no es captura directa, no demuestra una equivalencia física externa y no representa por sí sola el conjunto del procesamiento v27.</p></div>
+        <div class="video-card"><video data-dee-video controls muted playsinline preload="metadata" aria-label="Visualización conceptual de interacción DEE"><source src="04_topological_collider.webm" type="video/webm"><source src="04_topological_collider.mp4" type="video/mp4"></video><p>Esta animación muestra de forma simplificada cómo dos patrones pueden interactuar dentro de DEE. Las mediciones del experimento se registran por separado.</p></div>
       </div>
     </section>
 
     <section class="section" id="fisica" aria-labelledby="physics-title">
       <div class="physics-layout">
-        <div><div class="eyebrow">De la dinámica a la física</div><h2 id="physics-title">Tres capas que no deben confundirse.</h2><p>La física DEE se construye después de estudiar la dinámica nativa. Una representación matemática puede ser exacta dentro de un sector y aun así no demostrar que nuestro universo utilice el mismo sustrato.</p><div class="physics-topics"><div class="physics-topic">Sectores reversibles y representación unitaria</div><div class="physics-topic">Schrödinger bajo condiciones sectoriales</div><div class="physics-topic">Composición, medida y entrelazamiento efectivo</div><div class="physics-topic">Descripción relativista efectiva</div><div class="physics-topic">Geometría métrica y ecuaciones de campo bajo premisas</div><div class="physics-topic">Termodinámica y transporte colectivo por sectores</div></div></div>
+        <div><div class="eyebrow">Física en DEE</div><h2 id="physics-title">Qué observamos y qué queda por comprobar</h2><div class="button-row"><a class="button button--solid" href="#fisica-en-accion">Ver ejemplos en Física en acción</a></div></div>
         <div class="layers">
-          <article class="layer-card"><span>CAPA 1</span><h3>Física interna DEE</h3><p>Regla v27, causalidad, transporte, interacción, observación, historia, información y recurrencia. Estas afirmaciones se formulan dentro del propio mundo DEE.</p></article>
-          <article class="layer-card"><span>CAPA 2</span><h3>Representaciones y sectores efectivos</h3><p>Unitariedad, Schrödinger, composición/entrelazamiento, relatividad efectiva, métrica, fase, termodinámica e hidrodinámica bajo premisas explícitas.</p><div class="badge-row"><span class="badge badge--sector">Construcción sectorial</span></div></article>
-          <article class="layer-card"><span>CAPA 3</span><h3>Correspondencia con nuestro universo</h3><p>Identificar variables efectivas con magnitudes y fenómenos físicos externos exige calibración, predicción y validación independiente.</p><div class="badge-row"><span class="badge badge--hypothesis">Hipótesis abierta</span></div></article>
+          <article class="layer-card"><span>CAPA 1</span><h3>Lo que ocurre en DEE</h3><p>En las pruebas se observan, por ejemplo, patrones que se mueven y cambios que dejan huellas.</p><div class="badge-row"><span class="badge badge--measured">Resultado medido</span></div></article>
+          <article class="layer-card"><span>CAPA 2</span><h3>Cómo se explica con matemáticas</h3><p>Algunas descripciones matemáticas funcionan para casos que cumplen condiciones específicas.</p><div class="badge-row"><span class="badge badge--sector">Descripción para ciertos casos</span></div></article>
+          <article class="layer-card"><span>CAPA 3</span><h3>Qué podría relacionarse con nuestro universo</h3><p>Para establecer una relación hacen falta predicciones y pruebas independientes.</p><div class="badge-row"><span class="badge badge--hypothesis">Hipótesis abierta</span></div></article>
         </div>
-      </div>
-      <div style="margin-top:28px">
-        <details><summary>¿DEE “ya demuestra” mecánica cuántica?</summary><div>No. El corpus v27 desarrolla representaciones cuánticas y construcciones sectoriales en dominios definidos. La identificación con la física cuántica de nuestro universo es una cuestión adicional de correspondencia.</div></details>
-        <details><summary>¿La ecuación de Schrödinger fue programada dentro del kernel?</summary><div>No. En sectores reversibles se construye una representación unitaria y, bajo condiciones declaradas, un generador y formas de Schrödinger. La ecuación pertenece a la representación del sector, no a una instrucción microscópica insertada como objetivo.</div></details>
-        <details><summary>¿DEE prueba gravedad o relatividad general?</summary><div>No. Se desarrollan descripciones relativistas y geométricas efectivas bajo premisas. Una respuesta geométrica interna no equivale automáticamente a gravitación universal ni fija por sí sola las constantes físicas de nuestro universo.</div></details>
       </div>
     </section>
 
-    <!-- Física en acción · Propuesta editorial «Nueve fenómenos» (noviembre de 2026).
-         Videos pendientes: cada demostración tiene un hueco <div class="video-slot">. Cuando exista el video,
-         sustituir el hueco por:
-         <video data-dee-video controls muted playsinline preload="metadata" aria-label="…"><source src="ARCHIVO.webm" type="video/webm"><source src="ARCHIVO.mp4" type="video/mp4"></video>
-         y retirar la clase "video-card--pending" de su contenedor. -->
     <section class="section" id="fisica-en-accion" aria-labelledby="action-title">
       <div class="physics-layout">
-        <div><div class="eyebrow">Física en acción</div><h2 id="action-title">Nueve formas en que una misma dinámica genera física.</h2><p>Dentro de Universe v27, las configuraciones pueden viajar, encontrarse, transformar información, formar estructuras y modificar el entorno en el que evolucionarán otras configuraciones. A partir de las mismas leyes locales aparecen distintos regímenes físicos, determinados por las relaciones entre sus componentes y por su historia.</p><p class="muted">Esta colección reúne fenómenos observados en experimentos controlados de DEE. Explora cómo se conserva un patrón, cómo un encuentro cambia su trayectoria, cómo una organización define su geometría y cómo el pasado modifica el acceso a nuevas regiones del universo.</p><div class="button-row"><a class="button button--solid" href="#fenomenos-a">Explorar los fenómenos</a><a class="button" href="#fisica-en-accion-video">Ver las demostraciones</a><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Suplemento%20Maestro%20Integral%20DEE%20V4.0.2">Solicitar el suplemento</a></div></div>
-        <div class="video-card" id="fisica-en-accion-video"><video data-dee-video controls playsinline preload="none" poster="presentacion_fisica_en_accion_es.jpg" aria-label="Video de presentación · Física en acción"><source src="presentacion_fisica_en_accion_es.webm" type="video/webm"><source src="presentacion_fisica_en_accion_es.mp4" type="video/mp4"></video><p>PRESENTACIÓN · Visualización conceptual · Una dinámica común, múltiples comportamientos físicos: transporte, recombinación, geometría, huellas del pasado, correlaciones e instrumentos.</p></div>
+        <div><div class="eyebrow">Física en acción</div><h2 id="action-title">Nueve comportamientos que surgen de una sola regla</h2><p>En las pruebas de DEE, los patrones pueden moverse, encontrarse, cambiar de rumbo y dejar huellas. Cada ejemplo muestra qué pasó y en qué condiciones se observó.</p><p class="muted">Las animaciones ayudan a imaginar lo que ocurre. Las fichas incluyen la referencia a cada experimento.</p><div class="button-row"><a class="button button--solid" href="#fenomenos-a">Explorar los fenómenos</a><a class="button" href="#fisica-en-accion-video">Ver el video de presentación</a></div></div>
+        <div class="video-card" id="fisica-en-accion-video"><video data-dee-video controls playsinline preload="none" poster="presentacion_fisica_en_accion_es.jpg" aria-label="Video de presentación · Física en acción"><source src="presentacion_fisica_en_accion_es.webm" type="video/webm"><source src="presentacion_fisica_en_accion_es.mp4" type="video/mp4"></video><p>PRESENTACIÓN · Visualización conceptual · Una dinámica común, múltiples comportamientos físicos.</p></div>
       </div>
 
       <div class="phenom-block" id="fenomenos-a" aria-labelledby="block-a-title">
-        <div class="phenom-block-head"><div class="eyebrow">Bloque A · Fenómenos 01–03</div><h3 id="block-a-title">Movimiento e información</h3><p>Del estado local a la continuidad de un patrón.</p></div>
+        <div class="phenom-block-head"><div class="eyebrow">Bloque A · Fenómenos 01–03</div><h3 id="block-a-title">Movimiento e información</h3><p>Cómo se extiende un cambio y cómo se conserva un patrón al moverse.</p></div>
         <div class="phenom-grid">
           <article class="phenom-card" id="fenomeno-01">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen01_causalidad_local_es.jpg" aria-label="Visualización conceptual: Causalidad local"><source src="fen01_causalidad_local_es.webm" type="video/webm"><source src="fen01_causalidad_local_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">01</span><h4>Causalidad local</h4><p class="phenom-kicker">Cada cambio tiene una historia</p><p>En DEE, una alteración localizada puede desencadenar una sucesión de cambios. La evolución de cada región depende del estado de su entorno y sus efectos se extienden paso a paso.</p>
+            <div class="phenom-body"><span class="phenom-num">01</span><h4>Cómo se extiende un cambio</h4><p class="phenom-tech">Nombre técnico · Causalidad local</p><p>Un cambio en una posición puede afectar primero a sus vecinas. Esas vecinas pueden cambiar otras posiciones en el paso siguiente.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara dos mundos que empiezan iguales. Cambia un punto en uno de ellos y observa cómo aparecen las diferencias, paso a paso.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · caps. 1–3 y 9</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-02">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen02_vacio_informacional_es.jpg" aria-label="Visualización conceptual: Vacío informacional"><source src="fen02_vacio_informacional_es.webm" type="video/webm"><source src="fen02_vacio_informacional_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">02</span><h4>Vacío informacional</h4><p class="phenom-kicker">Lo que parece vacío también puede influir</p><p>Dentro de DEE, una posición sin ocupación material puede contener información interna capaz de modificar la evolución posterior. Dos universos con la misma apariencia inicial pueden desarrollar configuraciones diferentes.</p>
+            <div class="phenom-body"><span class="phenom-num">02</span><h4>Lo que parece vacío guarda información</h4><p class="phenom-tech">Nombre técnico · Vacío informacional</p><p>Dos zonas pueden parecer iguales y, aun así, guardar información distinta. En las pruebas de DEE, esa diferencia hizo que aparecieran patrones visibles distintos más adelante.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara dos entornos con la misma imagen inicial. Una diferencia interna en una zona aparentemente vacía cambia lo que se ve con el tiempo.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 3</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-03">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen03_transporte_reversibilidad_es.jpg" aria-label="Visualización conceptual: Transporte y reversibilidad"><source src="fen03_transporte_reversibilidad_es.webm" type="video/webm"><source src="fen03_transporte_reversibilidad_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">03</span><h4>Transporte y reversibilidad</h4><p class="phenom-kicker">Una configuración puede viajar conservando su identidad</p><p>En sectores de propagación libre, DEE transporta patrones dirigidos que conservan su información espacial. En trayectorias periódicas, esos patrones pueden recuperar exactamente su configuración de partida.</p>
+            <div class="phenom-body"><span class="phenom-num">03</span><h4>Patrones que se mueven y vuelven al inicio</h4><p class="phenom-tech">Nombre técnico · Transporte y reversibilidad</p><p>En ciertos recorridos, un patrón avanza sin perder la forma en que están dispuestas sus partes. En un recorrido que se repite, puede volver a la misma disposición inicial.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Sigue un patrón que se vuelve a formar en posiciones sucesivas. El retorno al inicio es el ejemplo visible. La reversibilidad se refiere a poder reconstruir un estado anterior a partir del siguiente.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · caps. 3 y 5</span></div></div>
           </article>
         </div>
       </div>
-
       <div class="phenom-block" id="fenomenos-b" aria-labelledby="block-b-title">
-        <div class="phenom-block-head"><div class="eyebrow">Bloque B · Fenómenos 04–06</div><h3 id="block-b-title">Transformación y organización</h3><p>Los encuentros y la estructura material producen comportamientos distintos.</p></div>
+        <div class="phenom-block-head"><div class="eyebrow">Bloque B · Fenómenos 04–06</div><h3 id="block-b-title">Transformación y organización</h3><p>Qué pasa cuando las señales se encuentran y cómo la estructura guía los cambios.</p></div>
         <div class="phenom-grid">
           <article class="phenom-card" id="fenomeno-04">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen04_recombinacion_fisica_es.jpg" aria-label="Visualización conceptual: Recombinación física"><source src="fen04_recombinacion_fisica_es.webm" type="video/webm"><source src="fen04_recombinacion_fisica_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">04</span><h4>Recombinación física</h4><p class="phenom-kicker">Las señales pueden combinarse, desviarse o extinguir una salida</p><p>Dos señales que se encuentran pueden modificar su dirección y el flujo que llega a un receptor. La sincronización y el agrupamiento de los encuentros determinan distintos resultados, incluida la formación de nuevas configuraciones.</p>
+            <div class="phenom-body"><span class="phenom-num">04</span><h4>Qué pasa cuando se encuentran dos señales</h4><p class="phenom-tech">Nombre técnico · Recombinación física</p><p>Por separado, las dos señales llegan a la salida. Si se encuentran, pueden desviarse y dejar esa salida sin señales. El resultado depende de cuándo llegan y de cuáles se encuentran juntas.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara tres pruebas del mismo montaje. Envía la primera señal, luego la segunda por separado y por último ambas juntas. Observa qué llega a la salida en cada caso.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 4</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-05">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen05_transformacion_irreversibilidad_es.jpg" aria-label="Visualización conceptual: Transformación e irreversibilidad"><source src="fen05_transformacion_irreversibilidad_es.webm" type="video/webm"><source src="fen05_transformacion_irreversibilidad_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">05</span><h4>Transformación e irreversibilidad</h4><p class="phenom-kicker">El orden de las interacciones cambia el resultado</p><p>Los instrumentos materiales de DEE pueden escribir información sobre una señal o hacer converger estados inicialmente diferentes. Cambiar el orden de las operaciones puede modificar qué señales sobreviven y qué información queda registrada.</p>
+            <div class="phenom-body"><span class="phenom-num">05</span><h4>Cuando dos puntos de partida dan el mismo resultado</h4><p class="phenom-tech">Nombre técnico · Transformación e irreversibilidad</p><p>Una serie de interacciones puede hacer que dos estados distintos terminen exactamente igual. En otros casos, una interacción deja una marca en una señal que sigue su camino.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara dos estados iniciales que llegan al mismo final. A partir de ese final por sí solo no se puede saber cuál de los dos fue el inicial. También puedes comparar qué cambia al invertir el orden de las operaciones.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 5</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-06">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen06_geometria_organizacion_es.jpg" aria-label="Visualización conceptual: Geometría de organización"><source src="fen06_geometria_organizacion_es.webm" type="video/webm"><source src="fen06_geometria_organizacion_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">06</span><h4>Geometría de organización</h4><p class="phenom-kicker">La materia organizada define sus propios caminos</p><p>Una misma retícula admite distintas geometrías de propagación. En una capa triangular preparada dentro de DEE, la ausencia de una posición se expande formando un frente hexagonal, con una ley exacta de crecimiento y distancia.</p>
+            <div class="phenom-body"><span class="phenom-num">06</span><h4>Cómo la estructura marca los caminos</h4><p class="phenom-tech">Nombre técnico · Geometría de organización</p><p>Al retirar una posición de una capa del modelo, el efecto se extiende por la estructura. En la prueba descrita, el borde de la zona afectada toma forma de hexágono.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Sigue cómo crece la zona afectada en distintos pasos. La disposición de la capa determina por dónde avanza el cambio y cómo se miden las distancias en ella.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 6</span></div></div>
           </article>
         </div>
       </div>
-
       <div class="phenom-block" id="fenomenos-c" aria-labelledby="block-c-title">
-        <div class="phenom-block-head"><div class="eyebrow">Bloque C · Fenómenos 07–09</div><h3 id="block-c-title">Historia y observación</h3><p>La historia y los instrumentos condicionan los resultados accesibles.</p></div>
+        <div class="phenom-block-head"><div class="eyebrow">Bloque C · Fenómenos 07–09</div><h3 id="block-c-title">Historia y observación</h3><p>Cómo influyen lo que pasó antes y el instrumento que se usa para medir.</p></div>
         <div class="phenom-grid">
           <article class="phenom-card" id="fenomeno-07">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen07_memoria_entorno_es.jpg" aria-label="Visualización conceptual: Memoria física del entorno"><source src="fen07_memoria_entorno_es.webm" type="video/webm"><source src="fen07_memoria_entorno_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">07</span><h4>Memoria física del entorno</h4><p class="phenom-kicker">El pasado puede cambiar los caminos del futuro</p><p>Una fuente puede transformar el entorno y dejar una huella después de ser retirada. En los medios ensayados, esa organización residual puede alterar el tiempo de llegada, la trayectoria o la posibilidad de paso de una señal posterior.</p>
+            <div class="phenom-body"><span class="phenom-num">07</span><h4>La huella que queda en el entorno</h4><p class="phenom-tech">Nombre técnico · Memoria física del entorno</p><p>Algo puede cambiar el entorno y dejar una huella después de retirarse. En las pruebas, esa huella pudo retrasar una señal, desviarla o abrirle un paso.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Envía una señal por un entorno con huella y otra por un entorno de comparación. Observa si cambia el tiempo de llegada, la ruta o la posibilidad de pasar.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 7</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-08">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen08_correlaciones_historia_es.jpg" aria-label="Visualización conceptual: Correlaciones por historia compartida"><source src="fen08_correlaciones_historia_es.webm" type="video/webm"><source src="fen08_correlaciones_historia_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">08</span><h4>Correlaciones por historia compartida</h4><p class="phenom-kicker">Dos regiones pueden conservar una relación común</p><p>En un montaje preparado, DEE forma un mediador físico común que condiciona las respuestas de dos regiones separadas. Cuando los ajustes de sus instrumentos se acoplan a esa historia, aparecen correlaciones reproducibles con respuestas locales equilibradas.</p>
+            <div class="phenom-body"><span class="phenom-num">08</span><h4>Dos señales con un origen común</h4><p class="phenom-tech">Nombre técnico · Correlaciones por historia compartida</p><p>Dos señales que nacen del mismo encuentro toman rutas distintas. En este montaje, sus respuestas muestran un patrón al compararlas, con los instrumentos ajustados según ese origen compartido.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara los resultados de ambas zonas en varias pruebas. El patrón aparece al ver las respuestas juntas. Cada zona por separado conserva respuestas equilibradas en el montaje descrito.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · cap. 4</span></div></div>
           </article>
           <article class="phenom-card" id="fenomeno-09">
             <div class="video-card"><video data-dee-video controls playsinline preload="none" poster="fen09_observacion_tiempo_es.jpg" aria-label="Visualización conceptual: Observación y tiempo instrumental"><source src="fen09_observacion_tiempo_es.webm" type="video/webm"><source src="fen09_observacion_tiempo_es.mp4" type="video/mp4"></video></div>
-            <div class="phenom-body"><span class="phenom-num">09</span><h4>Observación y tiempo instrumental</h4><p class="phenom-kicker">El instrumento determina qué relación se registra</p><p>Distintas lecturas pueden revelar relaciones diferentes de una misma preparación. En ensayos comparados, instrumentos de DEE hacen coincidir el instante de respuesta de señales con distintos tiempos de vuelo, distinguiendo tránsito y lectura.</p>
+            <div class="phenom-body"><span class="phenom-num">09</span><h4>Qué registra el instrumento y cuándo responde</h4><p class="phenom-tech">Nombre técnico · Observación y tiempo instrumental</p><p>Distintas formas de medir pueden mostrar cosas distintas. En otra prueba, señales con tiempos de viaje diferentes hicieron responder al instrumento en el mismo paso de sus respectivos ensayos.</p>
+            <p class="phenom-observe"><strong>Qué observar</strong>Compara qué muestra cada forma de medir. Después, distingue el tiempo que tarda la señal en viajar del paso en que responde el instrumento.</p>
             <div class="phenom-foot"><span class="badge badge--measured">Medido en DEE</span><span class="phenom-ref">Suplemento V4.0.2 · caps. 5–6</span></div></div>
           </article>
         </div>
       </div>
 
-      <div class="science-note">Fenómenos observados en experimentos controlados dentro de DEE, referidos al Suplemento Maestro Integral DEE V4.0.2 (fecha de corte: 30 de noviembre de 2026). Son resultados internos de DEE: su correspondencia con fenómenos de nuestro universo es una cuestión aparte. Las nueve demostraciones son visualizaciones conceptuales: ilustran cada fenómeno sin reproducir el kernel ni la telemetría experimental. Los parámetros constructivos se reservan para el acceso científico controlado.</div>
+      <div class="science-note">Estos resultados se observaron dentro de DEE. Las animaciones ilustran las ideas de cada prueba; son visualizaciones conceptuales, no grabaciones de los experimentos. El Suplemento Maestro Integral DEE V4.0.2 documenta las mediciones.</div>
     </section>
 
-    <section class="section" id="preguntas" aria-labelledby="questions-title">
-      <div class="section-head section-head--center"><div class="eyebrow">Preguntas fundamentales</div><h2 id="questions-title">La filosofía aparece después del mecanismo, no en lugar de él.</h2><p>DEE hace concretas preguntas sobre identidad, observación, información y emergencia porque existe una dinámica explícita sobre la cual formularlas.</p></div>
+    <section class="section" id="preguntas" aria-labelledby="faq-title">
+      <div class="section-head section-head--center"><div class="eyebrow">Preguntas</div><h2 id="faq-title">Preguntas frecuentes</h2></div>
+      <div class="faq-list">
+        <details><summary>¿DEE “ya demuestra” mecánica cuántica?</summary><div>DEE usa herramientas de la mecánica cuántica para describir ciertos casos del modelo. Vincular esos casos con nuestro universo requiere pruebas independientes. <a class="faq-link" href="#fisica">Leer la sección Física</a></div></details>
+        <details><summary>¿La regla de DEE incluye la ecuación de Schrödinger?</summary><div>La ecuación aparece al describir matemáticamente ciertos casos de DEE en los que se puede reconstruir el estado anterior. La actualización de cada posición sigue la regla propia del modelo. <a class="faq-link" href="#fisica">Leer la sección Física</a></div></details>
+        <details><summary>¿DEE prueba gravedad o relatividad general?</summary><div>DEE desarrolla descripciones con rasgos de la relatividad. Para establecer una relación con la gravedad de nuestro universo hacen falta predicciones y pruebas independientes. <a class="faq-link" href="#fisica">Leer la sección Física</a></div></details>
+      </div>
+
+      <div class="section-head section-head--center" style="margin-top:56px"><div class="eyebrow">Preguntas fundamentales</div><h2 id="questions-title">Preguntas para seguir explorando</h2><p>Los experimentos de DEE permiten hacer preguntas sobre qué hace que un patrón conserve su identidad, qué información hace falta para predecir un cambio y qué puede revelar una medición.</p></div>
       <div class="question-grid">
-        <article class="question-card"><p>¿Qué hace que una organización siga siendo “la misma” cuando cambian sus componentes?</p></article>
-        <article class="question-card"><p>¿Cuánta información debe conservar un observador para predecir correctamente un futuro?</p></article>
-        <article class="question-card"><p>¿Puede una ley continua ser una descripción efectiva de una dinámica discreta?</p></article>
-        <article class="question-card"><p>¿Cómo distinguimos una correlación, una memoria y una relación cuántica efectiva?</p></article>
+        <article class="question-card"><p>¿Qué hace que un patrón siga siendo el mismo cuando cambian las partes que lo forman?</p></article>
+        <article class="question-card"><p>¿Qué información necesita guardar un observador para anticipar lo que ocurrirá después?</p></article>
+        <article class="question-card"><p>¿Puede una ecuación que describe cambios sin saltos explicar lo que ocurre en un modelo que avanza paso a paso?</p></article>
+        <article class="question-card"><p>¿Cómo distinguimos entre dos resultados que suelen aparecer juntos, una huella del pasado y una relación descrita con herramientas de la física cuántica?</p></article>
       </div>
     </section>
 
     <section class="section" id="documentos" aria-labelledby="docs-title">
-      <div class="section-head"><div class="eyebrow">Evidencia y publicaciones</div><h2 id="docs-title">Una ruta de lectura, no una pared de documentos.</h2><p>La página principal explica la base. La documentación profundiza de forma progresiva. Los materiales que permiten reconstruir la implementación propietaria se gestionan por separado.</p></div>
+      <div class="section-head"><div class="eyebrow">Documentos</div><h2 id="docs-title">Ruta de lectura de Física</h2><p>Puedes empezar por la introducción al modelo y seguir con los documentos que explican el procesamiento, la física y las pruebas. Los detalles necesarios para reconstruir el modelo se gestionan con acceso autorizado.</p></div>
       <div class="docs-grid docs-grid--four">
-        <article class="doc-card"><div class="eyebrow">Primera lectura</div><h3>DEE Universe v27 — Qué es, cómo funciona y por qué surgió</h3><p>Origen, celda/posición, tick, ejemplo de transporte y transición hacia sectores efectivos.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20documento%20introductorio%20DEE%20v27">Solicitar documento</a></article>
-        <article class="doc-card"><div class="eyebrow">Procesamiento</div><h3>Procesamiento Nativo DEE</h3><p>Memoria, aprendizaje, composición, transferencia funcional, reprogramación, recurrencia e historia distribuida.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Procesamiento%20Nativo%20DEE">Solicitar documento</a></article>
-        <article class="doc-card"><div class="eyebrow">Física</div><h3>Física DEE · Tratado V4.0.1</h3><p>Microdinámica, observadores, información y desarrollo de sectores cuánticos, relativistas, geométricos, térmicos y colectivos.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Tratado%20DEE%20V4.0.1">Solicitar documento</a></article>
-        <article class="doc-card"><div class="eyebrow">Física en acción</div><h3>Suplemento Maestro Integral DEE V4.0.2</h3><p>Repertorio integrado de propiedades demostradas: los nueve fenómenos de Física en acción y su evidencia experimental.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Suplemento%20Maestro%20Integral%20DEE%20V4.0.2">Solicitar documento</a></article>
+        <article class="doc-card"><div class="eyebrow">Primera lectura</div><h3>DEE Universe v27 — Qué es, cómo funciona y por qué surgió</h3><p>Una introducción al origen del proyecto, las posiciones de la red y los pasos de actualización. Incluye un ejemplo de cómo se mueve un patrón y explica cómo se llega a descripciones matemáticas que sirven para ciertos casos.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20documento%20introductorio%20DEE%20v27">Solicitar documento</a></article>
+        <article class="doc-card"><div class="eyebrow">Procesamiento</div><h3>Procesamiento Nativo DEE</h3><p>Cómo las señales y sus encuentros dejan huellas, cambian respuestas futuras y permiten que algunas operaciones se encadenen, se trasladen a otra configuración o cambien con nuevas interacciones.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Procesamiento%20Nativo%20DEE">Solicitar documento</a></article>
+        <article class="doc-card"><div class="eyebrow">Física</div><h3>Tratado DEE V4.0.1</h3><p>Cómo funciona DEE y cómo se describen sus comportamientos con matemáticas.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20Tratado%20DEE%20V4.0.1">Solicitar documento</a></article>
+        <article class="doc-card"><div class="eyebrow">Física en acción</div><h3>Suplemento Maestro Integral DEE V4.0.2</h3><p>Los nueve fenómenos y las pruebas que los respaldan. Corte al 30 de noviembre de 2026.</p><a class="button" href="mailto:info@dee-universe.com?subject=Solicitud%20del%20Suplemento%20Maestro%20Integral%20DEE%20V4.0.2">Solicitar el suplemento</a></article>
       </div>
-      <div class="science-note">Un registro público de claims puede añadirse como página secundaria cuando se publique: cada claim debería conservar clase, dominio, versión de kernel, controles, estado y referencia documental.</div>
+      <div class="science-note">Si se publica un registro de las afirmaciones del proyecto, cada ficha indicará qué se afirma, en qué condiciones aplica, qué versión se usó, qué pruebas lo respaldan y dónde leer el detalle.</div>
     </section>
 
     <section class="section section--compact" aria-labelledby="history-title">
-      <div class="section-head"><div class="eyebrow">Historia científica</div><h2 id="history-title">La evolución de versiones debe mostrar corrección, no “versionitis”.</h2><p>DEE cambió porque los controles y la ingeniería obligaron a cambiarlo. V27 es la referencia canónica vigente; las etapas anteriores conservan valor genealógico cuando ayudan a entender qué se corrigió.</p></div>
-      <div class="history-strip"><div class="history-step"><strong>V24</strong>base pública visual</div><div class="history-step"><strong>V25</strong>campañas y optimización</div><div class="history-step"><strong>V25.5</strong>consolidación</div><div class="history-step"><strong>V26</strong>pruebas de cambios</div><div class="history-step current"><strong>V27</strong>referencia vigente</div></div>
+      <div class="section-head"><div class="eyebrow">Versiones</div><h2 id="history-title">Historia de DEE</h2><p>Las nuevas versiones reflejan cambios que surgieron al probar el modelo, comparar resultados y corregir explicaciones. La versión 27 es la referencia actual. Las anteriores ayudan a entender qué cambió y por qué.</p></div>
+      <div class="history-strip"><div class="history-step"><strong>V24</strong>Primera base visual pública.</div><div class="history-step"><strong>V25</strong>Series de pruebas y mejoras de funcionamiento.</div><div class="history-step"><strong>V25.5</strong>Integración de los cambios en una versión.</div><div class="history-step"><strong>V26</strong>Pruebas de los cambios introducidos.</div><div class="history-step current"><strong>V27</strong>Versión de referencia actual.</div></div>
     </section>
 
     <section class="section" id="colaboracion" aria-labelledby="collab-title">
-      <div class="section-head"><div class="eyebrow">Colaboración</div><h2 id="collab-title">Primero intentar reproducir, romper y comprender mejor DEE.</h2><p>Las rutas de colaboración se ordenan por su valor científico antes que por su valor comercial.</p></div>
+      <div class="section-head"><div class="eyebrow">Colaboración</div><h2 id="collab-title">Colaboración</h2><p>Si te interesa comprobar un resultado, estudiar una pregunta o comparar DEE con otros métodos, puedes contactar al equipo con una propuesta concreta.</p></div>
       <div class="collab-grid">
-        <article class="collab-card"><div class="eyebrow">01</div><h3>Réplica independiente</h3><p>Reejecutar suites, introducir controles nuevos y verificar claims dentro de su dominio.</p></article>
-        <article class="collab-card"><div class="eyebrow">02</div><h3>Teoría y academia</h3><p>Análisis matemático, observadores, límites continuos, sistemas complejos, seminarios, tesis y revisión interdisciplinaria.</p></article>
-        <article class="collab-card"><div class="eyebrow">03</div><h3>Tecnología y benchmarking</h3><p>Representar problemas reales y comparar rendimiento, robustez y costo contra métodos convencionales.</p></article>
+        <article class="collab-card"><div class="eyebrow">01</div><h3>Repetir los experimentos de forma independiente</h3><p>Vuelve a realizar un conjunto de pruebas, añade nuevas comparaciones o comprueba si el resultado se repite bajo las condiciones descritas. Indica qué afirmación quieres revisar y qué prueba te ayudaría a hacerlo.</p></article>
+        <article class="collab-card"><div class="eyebrow">02</div><h3>Colaborar con universidades o equipos de investigación</h3><p>Propón un análisis matemático o físico, un seminario, una tesis o una revisión con personas de distintas disciplinas. Algunas preguntas posibles son qué puede registrar un instrumento y cuándo una ecuación que describe cambios continuos sirve para explicar un modelo que avanza por pasos.</p></article>
+        <article class="collab-card"><div class="eyebrow">03</div><h3>Comparar DEE con otras tecnologías</h3><p>Plantea un problema concreto y compara cómo lo resuelve DEE frente a otros métodos. La comparación puede medir cuánto tarda cada método, cómo responde cuando cambian las condiciones y cuánto cuesta utilizarlo.</p></article>
       </div>
       <div class="contact-layout" style="margin-top:28px">
-        <div><div class="eyebrow">Contacto</div><h2>Conversemos sobre una pregunta concreta.</h2><p class="muted">Indica si tu interés es réplica, teoría, academia, tecnología, acceso técnico, inversión o licencia. Para ciencia, incluye la pregunta o claim que deseas revisar.</p><a class="contact-email" href="mailto:info@dee-universe.com">info@dee-universe.com</a></div>
-        <div class="contact-panel"><h3>Rutas de contacto</h3><ul class="intent-list"><li>Réplica científica y controles</li><li>Análisis matemático o físico</li><li>Colaboración universitaria</li><li>Benchmark tecnológico</li><li>Acceso técnico controlado</li><li>Inversión o licenciamiento</li></ul><a class="button button--solid" href="mailto:info@dee-universe.com?subject=Colaboracion%20DEE%20Universe%20v27">Iniciar conversación</a><p class="ip-note">La documentación pública explica el marco. El source, el conjunto reconstructivo de reglas, constantes, secuencias internas y configuraciones sensibles permanecen bajo acceso controlado. Al escribir, se aplica el <a href="/privacidad">Aviso de privacidad</a>.</p></div>
+        <div><div class="eyebrow">Contacto</div><h2>Contacto</h2><p class="muted">Al escribir, indica si tu interés es repetir una prueba, estudiar el modelo, colaborar desde una universidad, comparar tecnologías, solicitar acceso técnico o conversar sobre inversión o licencias. Si tu consulta es científica, incluye la pregunta o el resultado que quieres revisar.</p><a class="contact-email" href="mailto:info@dee-universe.com">info@dee-universe.com</a></div>
+        <div class="contact-panel"><h3>¿Sobre qué quieres escribir?</h3><ul class="intent-list"><li>Repetir una prueba</li><li>Estudiar el modelo</li><li>Colaborar desde una universidad</li><li>Comparar tecnologías</li><li>Solicitar acceso técnico</li><li>Inversión o licencias</li></ul><a class="button button--solid" href="mailto:info@dee-universe.com?subject=Colaboracion%20DEE%20Universe%20v27">Escribir al equipo</a><p class="ip-note">La documentación pública explica cómo funciona DEE. El acceso al código y a los detalles de las reglas y configuraciones necesarias para reconstruirlo se gestiona por separado. <a href="/privacidad">Aviso de privacidad</a></p></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer"><div class="footer-inner"><div><div class="footer-brand">DEE UNIVERSE</div><p class="muted">Mecanismo + evidencia + matemática + límites.</p></div><div><div class="footer-title">EXPLORAR</div><div class="footer-links"><a href="#que-es">Qué es</a><a href="#capacidades">Capacidades</a><a href="#evidencia">Evidencia</a><a href="#fisica">Física</a><a href="#fisica-en-accion">Física en acción</a></div></div><div><div class="footer-title">CONTINUAR</div><div class="footer-links"><a href="#documentos">Documentos</a><a href="#colaboracion">Colaboración</a><a href="/privacidad">Privacidad</a><a href="/home" lang="en">English</a></div></div></div><div class="footer-bottom"><span>© 2026 DEE Universe · Ivan Erick Tlaltecatl Morales</span><span>Las correspondencias con la naturaleza requieren validación independiente.</span></div></footer>
-  <script src="dee-universe.js?v=27.1"></script>
+  <script src="dee-universe.js?v=27.2"></script>
 </body>
 </html>
