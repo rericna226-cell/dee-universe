@@ -121,5 +121,11 @@
       const card = video.closest('.video-card');
       if (card) card.classList.add('video-unavailable');
     });
+    // Solo un video suena a la vez: al reproducir uno se pausan los demás.
+    video.addEventListener('play', () => {
+      qsa('video[data-dee-video]').forEach((other) => {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
   });
 })();
